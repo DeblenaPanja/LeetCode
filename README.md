@@ -345,4 +345,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0042-trapping-rain-water](https://github.com/DeblenaPanja/LeetCode/tree/master/0042-trapping-rain-water) |
+## Graph Theory
+|  |
+| ------- |
+| [1791-find-center-of-star-graph](https://github.com/DeblenaPanja/LeetCode/tree/master/1791-find-center-of-star-graph) |
 <!---LeetCode Topics End-->
